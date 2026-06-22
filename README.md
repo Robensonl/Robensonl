@@ -1,62 +1,128 @@
-<!-- ANIMATED HEADER -->
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+---
+
+## 🛡️ PROYECTO ESTRELLA: ROBENGATE SENTINEL
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:0a2a4a,60:58a6ff,100:00d4ff&height=220&section=header&text=Robenson%20Louissaint&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%7C%20Cybersecurity%20Engineer%20%7C%20Québec%2C%20Canada%20%F0%9F%87%A8%F0%9F%87%A6&descAlignY=56&descSize=16&animation=fadeIn&stroke=58a6ff&strokeWidth=1" width="100%"/>
+[![RobenGate Sentinel](https://img.shields.io/badge/⭐_ROBENGATE_SENTINEL-Platform_Enterprise_SIEM%2FSOC-00B4D8?style=for-the-badge&logo=shield&logoColor=white)](https://github.com/Robensonl/robengate-sentinel)
+[![Security Score](https://img.shields.io/badge/🛡️_Security_Score-85%2F100_OWASP_SAMM_Level_4-0A1929?style=for-the-badge&logo=owasp&logoColor=white)](https://github.com/Robensonl/robengate-sentinel)
+[![Kubernetes](https://img.shields.io/badge/☸️_Kubernetes-1.29%2B-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://github.com/Robensonl/robengate-sentinel)
+[![Helm](https://img.shields.io/badge/⛵_Helm-3.0-0F1689?style=for-the-badge&logo=helm&logoColor=white)](https://github.com/Robensonl/robengate-sentinel)
+[![Docker](https://img.shields.io/badge/🐳_Docker-24-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://github.com/Robensonl/robengate-sentinel)
 
-<br/>
+### ⭐ Una plataforma SIEM/SOC Enterprise de código abierto — construida desde cero.
 
-<!-- TYPING ANIMATION -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&height=60&lines=👋+Hi%2C+I'm+Robenson+Louissaint;💻+Full-Stack+Web+Developer;🔐+Cybersecurity+Engineering+Student;🚀+Building+Secure+%26+Scalable+Apps;🌟+Open+to+Opportunities+%26+Collaborations)](https://git.io/typing-svg)
+</div>
 
-<br/>
+> **"Democratizando la seguridad enterprise para organizaciones de cualquier tamaño."**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/robenson-louissaint/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://robensonl.github.io/robenson_portfolio/)
-[![Email](https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:robenson.louissaint.dev@gmail.com)
+### 📊 Capacidades del Sistema
 
-<br/>
+| Capacidad | Implementación |
+|-----------|----------------|
+| 🔐 **Autenticación Zero-Trust** | JWT (15min/7d) + MFA (TOTP/Email) + WebAuthn/FIDO2 |
+| 🧠 **Correlación de amenazas** | Motor heurístico con IA + 10+ señales de riesgo |
+| 🍯 **Honeypot activo** | SSH (port 2222) + HTTP (port 8080) con geo-localización |
+| ⚙️ **SOAR Automatizado** | Playbooks con 8 acciones, 4 triggers, historial de ejecución |
+| 📊 **Observabilidad** | Prometheus + Grafana + Alertmanager |
+| ☸️ **Cloud-Native** | Docker + Kubernetes + Helm + Nginx TLS 1.3 |
+| 🗄️ **Polyglot Persistence** | PostgreSQL 16 + MongoDB 7 + Redis 7 |
+| 👥 **RBAC** | 4 roles: admin, analyst, responder, viewer |
+| 🧪 **Security Score** | 85/100 — OWASP SAMM Level 4 |
 
-<a href="https://github.com/Robensonl?tab=repositories&q=&type=&language=&sort=" title="🔐 View my Cybersecurity & Security-focused repositories"><img src="https://img.shields.io/badge/Focus-Cybersecurity-00d4ff?style=flat-square&logo=hackthebox&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/robenson-louissaint/" title="💼 Open to internships, junior roles & freelance projects — Let's connect!"><img src="https://img.shields.io/badge/Available-Open%20to%20Work-brightgreen?style=flat-square&logo=checkmarx&logoColor=white"/></a>
-<a href="https://github.com/Robensonl" title="🇨🇦 Based in Québec, Canada — Visit my GitHub profile"><img src="https://img.shields.io/badge/Based%20In-Québec%2C%20Canada-red?style=flat-square&logo=google-maps&logoColor=white"/></a>
+### 📈 Métricas del Proyecto
 
-<br/><br/>
+| Métrica | Valor |
+|---------|-------|
+| **Security Score** | 85/100 (OWASP SAMM Level 4) |
+| **Endpoints API** | 102 RESTful documentados |
+| **Módulos Backend** | 22 controladores/rutas |
+| **Módulos Frontend** | 11 módulos React |
+| **Migraciones SQL** | 13 aplicadas |
+| **Servicios** | 22 servicios backend implementados |
+| **Bases de Datos** | PostgreSQL + MongoDB + Redis (Polyglot) |
 
-> ### 💬 *"Everything yields to diligence."*
+### 🚀 Stack Tecnológico
+
+| Capa | Tecnologías |
+|------|-------------|
+| **Frontend** | React 19 + Vite 5 + Tailwind CSS 4 + Zustand |
+| **Backend** | Node.js 20 + Express 4 + bcrypt + JWT |
+| **Auth** | WebAuthn/FIDO2 + TOTP + MFA Email |
+| **Bases de Datos** | PostgreSQL 16 + MongoDB 7 + Redis 7 |
+| **Infraestructura** | Docker 24 + Kubernetes 1.29+ + Helm 3 + Nginx 1.25 |
+| **Observabilidad** | Prometheus 2.x + Grafana 10.x + Alertmanager |
+
+### 🔗 Enlaces
+
+[![GitHub](https://img.shields.io/badge/GitHub-Repositorio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Robensonl/robengate-sentinel)
+[![Documentación](https://img.shields.io/badge/Documentación-Completa-00B4D8?style=for-the-badge&logo=readthedocs&logoColor=white)](https://github.com/Robensonl/robengate-sentinel/tree/main/docs-es)
+[![Demo](https://img.shields.io/badge/Demo-Solicitar-FF6B6B?style=for-the-badge&logo=youtube&logoColor=white)](mailto:robenson.louissaint.dev@gmail.com)
+
+### 🎯 ¿Por qué RobenGate Sentinel?
+
+| Problema | Solución RobenGate Sentinel |
+|----------|----------------------------|
+| ❌ Herramientas SIEM/SOC cuestan $50K-$200K/año | ✅ Open-source con modelo freemium + SaaS desde $99/mes |
+| ❌ Logs dispersos sin visibilidad centralizada | ✅ Dashboard SOC unificado + mapa de ataques en tiempo real |
+| ❌ Respuesta a incidentes manual y lenta | ✅ SOAR con playbooks automáticos (bloqueo de IP, notificaciones) |
+| ❌ Autenticación débil o inexistente | ✅ Zero-Trust con JWT + MFA + WebAuthn/FIDO2 |
+
+---
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## 🚀 Featured Projects / Proyectos Destacados / Projets Phares
+
+<div align="center">
+
+| 🏆 Proyecto | 🛠️ Stack | 🔗 Enlaces |
+|---|---|---|
+| **🛡️ RobenGate Sentinel** | Node.js, React, PostgreSQL, MongoDB, Redis, Kubernetes, Helm, Prometheus | [GitHub](https://github.com/Robensonl/robengate-sentinel) |
+| **📰 News Explorer** | React 19, Node.js, MongoDB, JWT, Jest | [Frontend](https://github.com/Robensonl/news-explorer-frontend) · [Backend](https://github.com/Robensonl/news-explorer-backend) |
+| **🌎 Around The U.S.** | React 19, Express 5, MongoDB, PM2, Nginx | [Live Site](https://www.educben.mooo.com/) · [Repo](https://github.com/Robensonl/web_project_api_full) |
+| **💼 Portfolio** | Next.js, JavaScript, Tailwind CSS, MDX | [Repo](https://github.com/Robensonl/Spotlight) |
+| **☕ Coffee Shop** | HTML5, CSS3, Responsive Design | [Live](https://robensonl.github.io/web_project_coffeeshop/) · [Repo](https://github.com/Robensonl/web_project_coffeeshop) |
+| **🎨 Homeland** | HTML5, CSS3, Responsive Design | [Live](https://robensonl.github.io/web_project_homeland/) · [Repo](https://github.com/Robensonl/web_project_homeland) |
 
 </div>
 
 ---
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+### 📰 News Explorer — Full-Stack News App
+> 🔍 Search, save, and manage news articles with secure authentication and 65 automated tests.
 
-## 🧑‍💻 About Me
-
-<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280" alt="coding gif"/>
-
-I'm a certified **Full-Stack Web Developer** and **Computer Engineering student specializing in Cybersecurity**, based in Québec, Canada 🇨🇦.
-
-I build modern, secure, and scalable web applications — from pixel-perfect UIs to production-ready APIs with authentication, testing, and deployment.
-
-- 🔭 &nbsp; Currently working on **personal cybersecurity tools & full-stack projects**
-- 🌱 &nbsp; Deepening skills in **Ethical Hacking & Network Security**
-- 💼 &nbsp; Open to **internships, junior roles & freelance projects**
-- 🎯 &nbsp; Goal: Become a **Full-Stack Security Engineer**
-- ⚡ &nbsp; Fun fact: I debug with **coffee ☕ and persistence 💪**
-
-<br/>
-
-```
-📜  TripleTen — Web Developer Program (800+ hrs) ··············· Completed ✅
-🎓  IPP — Computer Engineering, Cybersecurity (4-year) ········· In Progress 🔄
-💼  Open to internships, junior roles & freelance projects
-```
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+| | |
+|---|---|
+| **Frontend** | React 19, Tailwind CSS, Vite, React Router |
+| **Backend** | Node.js, Express, MongoDB, JWT Auth |
+| **Testing** | 65 automated tests (Jest + Supertest) |
+| **Security** | Bcrypt, Helmet, Rate Limiting, CORS |
 
 ---
 
-## 🛠️ Tech Stack
+### 🌎 Around The U.S. — Full-Stack Social Platform
+> 📸 Photo-sharing app with user auth, profile editing, likes, and card management. **Deployed to production.**
+
+![Around the US](https://raw.githubusercontent.com/Robensonl/web_project_around_auth/main/src/assets/Home_page.jpg)
+
+| | |
+|---|---|
+| **Frontend** | React 19, Vite, Context API, BEM CSS |
+| **Backend** | Express 5, MongoDB, Mongoose, Celebrate/Joi |
+| **DevOps** | PM2, Nginx, Certbot (SSL), Cloud Server |
+| **Auth** | JWT, bcrypt, Protected Routes |
+
+🔗 [Live Site](https://www.educben.mooo.com/) · [Full-Stack Repo](https://github.com/Robensonl/web_project_api_full)
+
+---
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+## 🛠️ Tech Stack / Stack Tecnológico
 
 <div align="center">
 
@@ -78,26 +144,28 @@ I build modern, secure, and scalable web applications — from pixel-perfect UIs
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
 ### 🗄️ Database
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-### 🔧 Tools & DevOps
+### ☸️ Infrastructure & DevOps
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
-![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![PM2](https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 
 ### 🔐 Cybersecurity
 ![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white)
 ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logoColor=white)
 ![Nessus](https://img.shields.io/badge/Nessus-00C176?style=for-the-badge&logo=tenable&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Helmet.js](https://img.shields.io/badge/Helmet.js-000000?style=for-the-badge&logoColor=white)
+![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
 
 </div>
 
@@ -105,123 +173,67 @@ I build modern, secure, and scalable web applications — from pixel-perfect UIs
 
 ---
 
-## 🚀 Featured Projects
+## 🌍 Idiomas / Languages / Langues
 
-<div align="center">
+| Idioma | Nivel |
+|--------|-------|
+| 🇪🇸 **Español** | Nativo |
+| 🇫🇷 **Français** | Courant (Fluide) |
+| 🇭🇹 **Kreyòl Ayisyen** | Natif (Nativo) |
+| 🇬🇧 **English** | Professional Working Proficiency |
 
-| 🏆 Project | 🛠️ Stack | 🔗 Links |
-|---|---|---|
-| **📰 News Explorer** — Full-Stack News App | React 19, Node.js, MongoDB, JWT, Jest | [Frontend](https://github.com/Robensonl/news-explorer-frontend) · [Backend](https://github.com/Robensonl/news-explorer-backend) |
-| **🌎 Around The U.S.** — Social Platform | React 19, Express 5, MongoDB, PM2, Nginx | [Live Site](https://www.educben.mooo.com/) · [Repo](https://github.com/Robensonl/web_project_api_full) |
-| **💼 Portfolio** — Next.js App | Next.js, JavaScript, Tailwind CSS, MDX | [Repo](https://github.com/Robensonl/Spotlight) |
-| **☕ Coffee Shop** — Landing Page | HTML5, CSS3, Responsive Design | [Live](https://robensonl.github.io/web_project_coffeeshop/) · [Repo](https://github.com/Robensonl/web_project_coffeeshop) |
-| **🎨 Homeland** — Art Gallery | HTML5, CSS3, Responsive Design | [Live](https://robensonl.github.io/web_project_homeland/) · [Repo](https://github.com/Robensonl/web_project_homeland) |
-
-</div>
-
-<br/>
-
-### 📰 News Explorer — Full-Stack News App
-> 🔍 Search, save, and manage news articles with secure authentication and 65 automated tests.
-
-| | |
-|---|---|
-| **Frontend** | React 19, Tailwind CSS, Vite, React Router |
-| **Backend** | Node.js, Express, MongoDB, JWT Auth |
-| **Testing** | 65 automated tests (Jest + Supertest) |
-| **Security** | Bcrypt, Helmet, Rate Limiting, CORS |
-
-🔗 [Frontend Repo](https://github.com/Robensonl/news-explorer-frontend) · [Backend Repo](https://github.com/Robensonl/news-explorer-backend)
+> 💬 *"I speak 4 languages — enabling seamless collaboration with diverse, international teams in cybersecurity and software development."*
 
 ---
-
-### 🌎 Around The U.S. — Full-Stack Social Platform
-> 📸 Photo-sharing app with user auth, profile editing, likes, and card management. **Deployed to production.**
-
-![Around the US](https://raw.githubusercontent.com/Robensonl/web_project_around_auth/main/src/assets/Home_page.jpg)
-
-| | |
-|---|---|
-| **Frontend** | React 19, Vite, Context API, BEM CSS |
-| **Backend** | Express 5, MongoDB, Mongoose, Celebrate/Joi |
-| **DevOps** | PM2, Nginx, Certbot (SSL), Cloud Server |
-| **Auth** | JWT, bcrypt, Protected Routes |
-
-🔗 [Live Site](https://www.educben.mooo.com/) · [Full-Stack Repo](https://github.com/Robensonl/web_project_api_full)
-
----
-
-### 💼 Personal Portfolio — Next.js
-> 🎯 Professional portfolio built with Next.js, JavaScript, and Tailwind CSS.
-
-| | |
-|---|---|
-| **Tech** | Next.js, JavaScript, Tailwind CSS, MDX |
-
-🔗 [Repository](https://github.com/Robensonl/Spotlight)
-
----
-
-### ☕ Coffee Shop — Responsive Landing Page
-> ☕ Business landing page with forms, responsive layout, and clean HTML/CSS.
-
-![Coffee Shop](https://github.com/user-attachments/assets/ac9c95ae-c1cd-49e9-9634-dc90c0678857)
-
-| | |
-|---|---|
-| **Tech** | HTML5, CSS3, Responsive Design, Forms |
-
-🔗 [Live Site](https://robensonl.github.io/web_project_coffeeshop/) · [Repository](https://github.com/Robensonl/web_project_coffeeshop)
-
----
-
-### 🎨 Homeland — Art Gallery
-> 🌍 Digital art gallery showcasing stories and photos from around the world.
-
-| | |
-|---|---|
-| **Tech** | HTML5, CSS3, Responsive Design |
-
-🔗 [Live Site](https://robensonl.github.io/web_project_homeland/) · [Repository](https://github.com/Robensonl/web_project_homeland)
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ---
 
-## 🎓 Education
+## 🔐 Cybersecurity Skills / Competencias en Ciberseguridad / Compétences en Cybersécurité
+
+| Área | Herramientas / Técnicas |
+|------|-------------------------|
+| **Seguridad de Aplicaciones** | OWASP Top 10, JWT, MFA, WebAuthn/FIDO2, bcrypt, Helmet, CORS, Rate Limiting |
+| **SIEM / SOC** | Correlación de eventos, Threat Intelligence, SOAR Playbooks, Honeypot |
+| **Ethical Hacking** | Nmap, Metasploit, Nessus, Kali Linux, Reconocimiento, Fuerza Bruta |
+| **Cloud Security** | Kubernetes Security, Docker Security, TLS 1.3, HSTS, CSP |
+| **DevSecOps** | CI/CD Security, Infrastructure as Code, Secrets Management, GitOps |
+
+---
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+---
+
+## 🏅 Certificaciones / Certifications
+
+| Certificación | Emisor | Estado |
+|---------------|--------|--------|
+| 🛡️ **OWASP SAMM Level 4** | Auditoría RobenGate Sentinel | ✅ 85/100 |
+| 🔐 **Web Developer Program** | TripleTen | ✅ 800+ horas |
+| ☸️ **Kubernetes Fundamentals** | (Auto-didacta) | ✅ Aplicado en RobenGate Sentinel |
+| 🐳 **Docker & Containers** | (Auto-didacta) | ✅ Aplicado en RobenGate Sentinel |
+
+---
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+---
+
+## 🎓 Education / Educación / Formation
 
 <details>
 <summary><strong>🟧 TripleTen — Web Developer Program</strong> &nbsp;|&nbsp; March 2025 – February 2026 &nbsp;|&nbsp; 800+ hours &nbsp;|&nbsp; ✅ Completed</summary>
 
 <br>
 
-| Module | Duration |
-|--------|----------|
-| Intro to HTML & CSS | 2 weeks · 40 hrs |
-| Page Design & Semantics | 2 weeks · 40 hrs |
-| Development Workflow | 2 weeks · 40 hrs |
-| Advanced HTML & CSS | 2 weeks · 40 hrs |
-| Responsive Web Design | 2 weeks · 40 hrs |
-| Working with Designs (Figma) | 2 weeks · 40 hrs |
-| JavaScript & DOM | 2 weeks · 40 hrs |
-| JS Logic & Methods | 2 weeks · 40 hrs |
-| JS Objects & Events | 3 weeks · 60 hrs |
-| Object-Oriented Programming & Webpack | 2 weeks · 40 hrs |
-| Async JS & APIs | 2 weeks · 40 hrs |
-| React.js | 2 weeks · 40 hrs |
-| React Routing & State Management | 2 weeks · 40 hrs |
-| Backend: Node.js & Express.js | 2 weeks · 40 hrs |
-| Database Connection with REST API | 2 weeks · 40 hrs |
-| Frontend Authentication & Authorization | 2 weeks · 40 hrs |
-| Backend Authentication | 2 weeks · 40 hrs |
-| Final Project | 4 weeks · 120 hrs |
-
 **Skills mastered:** HTML, CSS, DOM, GitHub, Figma, Vite, React, JSON, REST API, Node.js, MongoDB, Express.js, Jest
 
 </details>
 
 <details>
-<summary><strong>🔵 IPP — Computer Engineering, Cybersecurity Specialization</strong> &nbsp;|&nbsp; 4-year program &nbsp;|&nbsp; 🔄 In Progress</summary>
+<summary><strong>🔵 IPP — Computer Engineering, Cybersecurity Specialization</strong> &nbsp;|&nbsp; 4-year program &nbsp;|&nbsp; 🔄 In Progress (Finalizando Julio 2026)</summary>
 
 <br>
 
@@ -238,6 +250,8 @@ I build modern, secure, and scalable web applications — from pixel-perfect UIs
 | **Management** | Software Design Methodologies, Quality Assurance, Project Formulation, IT Law |
 
 </details>
+
+---
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
@@ -260,6 +274,9 @@ I build modern, secure, and scalable web applications — from pixel-perfect UIs
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Robensonl&bg_color=0d1117&color=58a6ff&line=58a6ff&point=00d4ff&area=true&area_color=58a6ff&hide_border=true&radius=8" width="95%" alt="Contribution Graph"/>
 
 </div>
+
+---
+
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ---
@@ -273,18 +290,23 @@ I build modern, secure, and scalable web applications — from pixel-perfect UIs
 | 🎓 TripleTen Certified | Full-Stack Web Developer — 800+ hrs | Completed |
 | 🔐 Cybersecurity Student | Computer Engineering @ IPP — 4-year program | In Progress |
 | 🚀 Production Deployment | Around The U.S. — Live app with SSL, PM2, Nginx | Deployed |
+| 🛡️ RobenGate Sentinel | Enterprise SIEM/SOC Platform — Security Score 85/100 | Production Ready |
 | 🧪 65 Automated Tests | News Explorer — Jest + Supertest test suite | Shipped |
 | 🌐 Full-Stack Project | React 19 + Node.js + MongoDB + JWT Auth | Built |
 | 📱 Responsive Design | Multiple pixel-perfect responsive apps | Delivered |
 | 🔒 Security Implementation | Bcrypt, Helmet, Rate Limiting, CORS | Applied |
-| 💼 Portfolio Live | Next.js portfolio with JavaScript & Tailwind | Online |
+| ☸️ Kubernetes Deployment | Helm Charts + Kustomize for production | Implemented |
+| 🌍 4 Languages | Spanish, French, Haitian Creole, English | Fluent |
 
 </div>
+
+---
+
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Let's Connect / Conectemos / Connectons
 
 <div align="center">
 
@@ -297,6 +319,7 @@ I build modern, secure, and scalable web applications — from pixel-perfect UIs
 [![Email](https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:robenson.louissaint.dev@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Robensonl)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://robensonl.github.io/robenson_portfolio/)
+[![RobenGate Sentinel](https://img.shields.io/badge/🛡️_RobenGate_Sentinel-View_Project-00B4D8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Robensonl/robengate-sentinel)
 
 <br/>
 
