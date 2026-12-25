@@ -9,17 +9,17 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-Robensonl-0B1220?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Robensonl)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Robenson_Louissaint-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/robenson-louissaint)
-[![EducBen](https://img.shields.io/badge/EducBen-educben.com-1D4ED8?style=for-the-badge&logo=googlesites&logoColor=white)](https://educben.com)
+
 
 **Montréal, Québec, Canada**
 
-🇬🇧 [English](#english) &nbsp;|&nbsp; 🇫🇷 [Français](#français) &nbsp;|&nbsp; 🇪🇸 [Español](#español)
+EN [English](#english) &nbsp;|&nbsp; 🇫🇷 [Français](#français) &nbsp;|&nbsp; 🇪🇸 [Español](#español)
 
 </div>
 
 <a id="english"></a>
 
-## 🇬🇧 English
+## EN English
 
 ### Professional profile
 
@@ -138,7 +138,6 @@ My career objectives are roles as a **Junior SOC Analyst**, **Application Securi
 
 [![GitHub](https://img.shields.io/badge/GitHub-Robensonl-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Robensonl)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Robenson_Louissaint-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/robenson-louissaint)
-[![EducBen](https://img.shields.io/badge/EducBen-educben.com-1D4ED8?style=flat-square)](https://educben.com)
 
 ---
 
@@ -263,7 +262,6 @@ Mes objectifs professionnels sont les postes d’**analyste SOC junior**, d’**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Robensonl-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Robensonl)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Robenson_Louissaint-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/robenson-louissaint)
-[![EducBen](https://img.shields.io/badge/EducBen-educben.com-1D4ED8?style=flat-square)](https://educben.com)
 
 ---
 
