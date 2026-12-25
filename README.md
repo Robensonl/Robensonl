@@ -1,171 +1,419 @@
 <div align="center">
 
-# Robenson Louissaint
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner.svg">
+  <img src="./assets/hero-banner.svg" alt="Robenson Louissaint — Building Secure Software. Exploring Cybersecurity. Creating Technology." width="100%">
+</picture>
 
-**Computer Engineering (Cybersecurity Specialization) & Full Stack Web Developer**  
-*Aspiring SOC Analyst & DevSecOps Engineer*
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1400&color=60A5FA&center=true&vCenter=true&width=900&lines=Software+Developer;Cybersecurity+Enthusiast;Ethical+Hacking+Practitioner;Application+Security;DevSecOps+Learner;Technology+Entrepreneur)](https://github.com/Robensonl)
 
-Montréal, Québec, Canada
+[![GitHub](https://img.shields.io/badge/GitHub-Robensonl-0B1220?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Robensonl)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Robenson_Louissaint-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/robenson-louissaint)
+[![EducBen](https://img.shields.io/badge/EducBen-educben.com-1D4ED8?style=for-the-badge&logo=googlesites&logoColor=white)](https://educben.com)
 
-[English](#english) | [Français](#français)
+**Montréal, Québec, Canada**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Robensonl-181717?style=flat-square&logo=github)](https://github.com/Robensonl)
-
+🇬🇧 [English](#english) &nbsp;|&nbsp; 🇫🇷 [Français](#français) &nbsp;|&nbsp; 🇪🇸 [Español](#español)
 
 </div>
 
----
-
 <a id="english"></a>
-## English
 
-### Profile
+## 🇬🇧 English
 
-Computer Engineering student specializing in cybersecurity and Full Stack Web Developer, based in Montréal. Seeking a first role as a **Junior SOC Analyst**, **Application Security Analyst**, or **Full Stack Developer**, with a long-term focus on **DevSecOps and Cloud Security**. Currently preparing for the **CompTIA Security+** certification.
+### Professional profile
 
-### What I'm currently focusing on
+I am a **Software Developer** based in Montréal, with a strong focus on cybersecurity, ethical hacking and application security. I build practical full-stack applications and security-minded backend systems while developing my experience across SOC operations, secure development and cloud infrastructure.
 
-- Preparing for CompTIA Security+
-- Practicing SOC workflows in SOC/SIEM labs
-- Deepening application security and secure development practices
+My career objectives are roles as a **Junior SOC Analyst**, **Application Security Analyst**, **Junior Penetration Tester**, **Full Stack Developer**, and long-term progression toward **DevSecOps and Cloud Security**.
 
-### Featured projects
+### Career objectives
 
-| Project | Overview | Technologies / security focus |
-|---|---|---|
-| [RobenGate Sentinel](https://github.com/Robensonl/robengate-sentinel) | Personal cybersecurity project focused on source-code auditing and backend hardening. | Docker, secure backend practices, DevSecOps principles |
-| [Around The U.S.](https://github.com/Robensonl/web_project_api_full) | Full Stack MERN app for managing profiles and photo cards. | React 19, Node.js, Express 5, MongoDB, JWT, bcrypt |
-| FamilyFinance | In-development family budgeting app with multi-currency support (CAD/USD). | MERN, security-conscious architecture |
+- Junior SOC Analyst
+- Application Security Analyst
+- Junior Penetration Tester
+- Full Stack Developer
+- Long-term: DevSecOps and Cloud Security
 
 ### Technical skills
 
-**Frontend**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript_ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Responsive Design](https://img.shields.io/badge/Responsive_Design-4B5563?style=flat-square)
+#### Software development
 
-**Backend & databases**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![bcrypt](https://img.shields.io/badge/bcrypt-4A5568?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript_ES6%2B-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=0B1220)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 
-**Cybersecurity & DevSecOps**  
-![OWASP](https://img.shields.io/badge/Web_App_Security_OWASP-000000?style=flat-square&logo=owasp&logoColor=white)
-![Vulnerability Analysis](https://img.shields.io/badge/Vulnerability_Analysis-B42318?style=flat-square)
-![Code Auditing](https://img.shields.io/badge/Code_Auditing-6B4FBB?style=flat-square)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+#### Cybersecurity — practiced tools
+
+![Nmap](https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logo=nmap&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=zap&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-3E1F47?style=for-the-badge)
+![SQLmap](https://img.shields.io/badge/sqlmap-111827?style=for-the-badge)
+![Nikto](https://img.shields.io/badge/Nikto-374151?style=for-the-badge)
+![THC Hydra](https://img.shields.io/badge/THC_Hydra-111827?style=for-the-badge)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+**Specializations:** Network reconnaissance, scanning, traffic analysis, security assessment, web penetration testing, API testing, authentication and authorization analysis, vulnerability assessment, and mobile application security testing and assessment.
+
+#### DevSecOps, cloud and infrastructure
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**Currently learning:** REST API hardening, JWT and bcrypt implementation, OWASP-aligned secure development, DevSecOps practices, CI/CD security and Cloud Security.
+
+#### Databases
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### Cybersecurity expertise
+
+- Network reconnaissance and vulnerability scanning
+- Web application and REST API penetration testing
+- Authentication and authorization assessment
+- Wireshark traffic analysis
+- OWASP ZAP dynamic application testing
+- Controlled password-security testing with THC Hydra
+- Backend security auditing and secure development
+- Mobile application security testing and assessment
+- Docker-based security labs and infrastructure hardening
+
+### Featured projects
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/Robensonl/web_project_api_full">Around The U.S.</a></h3>
+      <p>Full-stack photo-sharing application with React 19, Node.js, Express 5, MongoDB, JWT and bcrypt.</p>
+      <img src="https://raw.githubusercontent.com/Robensonl/web_project_api_full/main/frontend/src/assets/screenshot-home.png" alt="Around The U.S. application screenshot" width="100%">
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/Robensonl/robengate_sentinel_docs">RobenGate Sentinel</a></h3>
+      <p>Cybersecurity and DevSecOps portfolio project focused on backend security auditing, Docker, secure development and vulnerability assessment. Public documentation is available; the implementation repositories are private.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>FamilyFinance</h3>
+      <p>MERN family finance application concept for budgets, CAD/USD transactions and financial visualization. Repository and public demo not yet published.</p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://educben.com">EducBen</a></h3>
+      <p>Online technology education initiative for programming and cybersecurity with a focus on educational accessibility. Currently in research and community-validation stage.</p>
+    </td>
+  </tr>
+</table>
 
 ### Education
 
-- **Computer Engineering, Cybersecurity Specialization** — Instituto Profesional Providencia (IPP), Chile · 2022–2026 · *Distinción Máxima* · 3,484 hours
-- **Full Stack Web Development** — TripleTen · 2024–2026
+- **Computer Engineering — Cybersecurity Specialization** · Instituto Profesional Providencia (IPP), Chile · Completed in 2026
+- **Full Stack Web Development** · TripleTen · Completed in 2026
+
+### Certifications
+
+- **CompTIA Security+** · **IN PREPARATION** · Not obtained
 
 ### Languages
 
-French (native) · Haitian Creole (native) · Spanish (advanced) · English (professional working proficiency)
+- English · Professional working proficiency
+- French · Native
+- Spanish · Advanced
+- Haitian Creole · Native
 
-### GitHub stats
+### Contact
 
-<div align="center">
-
-[![Robenson's GitHub stats](https://github-readme-stats.vercel.app/api?username=Robensonl&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/Robensonl)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Robensonl&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/Robensonl)
-
-</div>
+[![GitHub](https://img.shields.io/badge/GitHub-Robensonl-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Robensonl)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Robenson_Louissaint-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/robenson-louissaint)
+[![EducBen](https://img.shields.io/badge/EducBen-educben.com-1D4ED8?style=flat-square)](https://educben.com)
 
 ---
 
 <a id="français"></a>
-## Français
 
-### Profil
+## 🇫🇷 Français
 
-Étudiant en ingénierie informatique, spécialisé en cybersécurité, et développeur Web Full Stack à Montréal. Je recherche un premier poste comme **analyste SOC junior**, **analyste en sécurité applicative** ou **développeur Full Stack**, avec une évolution visée vers le **DevSecOps et la sécurité cloud**. Je prépare actuellement la certification **CompTIA Security+**.
+### Profil professionnel
 
-### Ce sur quoi je me concentre actuellement
+Je suis **développeur logiciel** à Montréal, avec une forte orientation vers la cybersécurité, le hacking éthique et la sécurité applicative. Je développe des applications Full Stack pratiques et des systèmes backend axés sur la sécurité, tout en consolidant mes compétences en opérations SOC, développement sécurisé et infrastructure cloud.
 
-- Préparation à la certification CompTIA Security+
-- Exercices pratiques SOC dans des laboratoires SOC/SIEM
-- Approfondissement de la sécurité applicative et des pratiques de développement sécurisé
+Mes objectifs professionnels sont les postes d’**analyste SOC junior**, d’**analyste en sécurité applicative**, de **pentesteur junior**, de **développeur Full Stack**, puis une évolution durable vers le **DevSecOps et la sécurité cloud**.
 
-### Projets phares
+### Objectifs professionnels
 
-| Projet | Aperçu | Technologies / angle sécurité |
-|---|---|---|
-| [RobenGate Sentinel](https://github.com/Robensonl/robengate-sentinel) | Projet personnel de cybersécurité axé sur l'audit du code source et le renforcement du backend. | Docker, pratiques de sécurisation backend, principes DevSecOps |
-| [Around The U.S.](https://github.com/Robensonl/web_project_api_full) | Application MERN Full Stack de gestion de profils et de cartes photo. | React 19, Node.js, Express 5, MongoDB, JWT, bcrypt |
-| FamilyFinance | Application en cours de développement pour le budget familial multidevise (CAD/USD). | MERN, architecture conçue avec la sécurité en tête |
+- Analyste SOC junior
+- Analyste en sécurité applicative
+- Pentesteur junior
+- Développeur Full Stack
+- Évolution à long terme : DevSecOps et sécurité cloud
 
 ### Compétences techniques
 
-**Frontend**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript_ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Responsive Design](https://img.shields.io/badge/Responsive_Design-4B5563?style=flat-square)
+#### Développement logiciel
 
-**Backend et bases de données**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![bcrypt](https://img.shields.io/badge/bcrypt-4A5568?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript_ES6%2B-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=0B1220)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 
-**Cybersécurité et DevSecOps**  
-![OWASP](https://img.shields.io/badge/Sécurité_Web_OWASP-000000?style=flat-square&logo=owasp&logoColor=white)
-![Vulnerability Analysis](https://img.shields.io/badge/Analyse_de_vulnérabilités-B42318?style=flat-square)
-![Code Auditing](https://img.shields.io/badge/Audit_de_code-6B4FBB?style=flat-square)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+#### Cybersécurité — outils pratiqués
+
+![Nmap](https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logo=nmap&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=zap&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-3E1F47?style=for-the-badge)
+![SQLmap](https://img.shields.io/badge/sqlmap-111827?style=for-the-badge)
+![Nikto](https://img.shields.io/badge/Nikto-374151?style=for-the-badge)
+![THC Hydra](https://img.shields.io/badge/THC_Hydra-111827?style=for-the-badge)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+**Expertises :** reconnaissance réseau, scan, analyse du trafic, évaluation de sécurité, tests d’intrusion web, tests d’API, analyse de l’authentification et des autorisations, évaluation des vulnérabilités, ainsi que tests et évaluation de la sécurité des applications mobiles.
+
+#### DevSecOps, cloud et infrastructure
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**En apprentissage :** renforcement des API REST, implémentation JWT et bcrypt, développement sécurisé selon OWASP, pratiques DevSecOps, sécurité CI/CD et sécurité cloud.
+
+#### Bases de données
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### Expertise en cybersécurité
+
+- Reconnaissance réseau et analyse des vulnérabilités
+- Tests d’intrusion d’applications web et d’API REST
+- Évaluation de l’authentification et des autorisations
+- Analyse du trafic avec Wireshark
+- Tests dynamiques avec OWASP ZAP
+- Tests contrôlés de sécurité des mots de passe avec THC Hydra
+- Audit de la sécurité backend et développement sécurisé
+- Tests et évaluation de la sécurité des applications mobiles
+- Laboratoires de sécurité Docker et durcissement des infrastructures
+
+### Projets phares
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/Robensonl/web_project_api_full">Around The U.S.</a></h3>
+      <p>Application Full Stack de partage de lieux utilisant React 19, Node.js, Express 5, MongoDB, JWT et bcrypt.</p>
+      <img src="https://raw.githubusercontent.com/Robensonl/web_project_api_full/main/frontend/src/assets/screenshot-home.png" alt="Capture d’écran de l’application Around The U.S." width="100%">
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/Robensonl/robengate_sentinel_docs">RobenGate Sentinel</a></h3>
+      <p>Projet portfolio de cybersécurité et DevSecOps consacré à l’audit backend, Docker, au développement sécurisé et à l’évaluation des vulnérabilités. La documentation publique est disponible ; les dépôts d’implémentation sont privés.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>FamilyFinance</h3>
+      <p>Concept d’application MERN de gestion financière familiale, avec budgets, transactions CAD/USD et visualisation financière. Dépôt et démonstration publique non publiés.</p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://educben.com">EducBen</a></h3>
+      <p>Initiative éducative en ligne dédiée aux technologies, à la programmation et à la cybersécurité, avec une attention portée à l’accès éducatif. Projet actuellement en recherche et validation communautaire.</p>
+    </td>
+  </tr>
+</table>
 
 ### Formation
 
-- **Ingénierie informatique, spécialisation en cybersécurité** — Instituto Profesional Providencia (IPP), Chili · 2022–2026 · *Distinción Máxima* · 3 484 heures
-- **Développement Web Full Stack** — TripleTen · 2024–2026
+- **Ingénierie informatique — spécialisation en cybersécurité** · Instituto Profesional Providencia (IPP), Chili · Formation complétée en 2026
+- **Développement Web Full Stack** · TripleTen · Formation complétée en 2026
+
+### Certifications
+
+- **CompTIA Security+** · **EN PRÉPARATION** · Certification non obtenue
 
 ### Langues
 
-Français (natif) · Créole haïtien (natif) · Espagnol (avancé) · Anglais (niveau professionnel intermédiaire)
+- Anglais · Niveau professionnel
+- Français · Langue maternelle
+- Espagnol · Niveau avancé
+- Créole haïtien · Langue maternelle
 
-### Statistiques GitHub
+### Contact
 
-<div align="center">
-
-[![Statistiques GitHub de Robenson](https://github-readme-stats.vercel.app/api?username=Robensonl&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/Robensonl)
-[![Langages principaux](https://github-readme-stats.vercel.app/api/top-langs/?username=Robensonl&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/Robensonl)
-
-</div>
+[![GitHub](https://img.shields.io/badge/GitHub-Robensonl-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Robensonl)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Robenson_Louissaint-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/robenson-louissaint)
+[![EducBen](https://img.shields.io/badge/EducBen-educben.com-1D4ED8?style=flat-square)](https://educben.com)
 
 ---
 
-[GitHub](https://github.com/Robensonl) · [Projet éducatif](https://educben.com)
+<a id="español"></a>
+
+## 🇪🇸 Español
+
+### Perfil profesional
+
+Soy **desarrollador de software** en Montreal, con un fuerte enfoque en ciberseguridad, hacking ético y seguridad de aplicaciones. Construyo aplicaciones Full Stack prácticas y sistemas backend orientados a la seguridad, mientras desarrollo experiencia en operaciones SOC, desarrollo seguro e infraestructura cloud.
+
+Mis objetivos profesionales son desempeñar roles como **Analista SOC Junior**, **Analista de Seguridad de Aplicaciones**, **Pentester Junior**, **Desarrollador Full Stack** y evolucionar a largo plazo hacia **DevSecOps y Seguridad Cloud**.
+
+### Objetivos profesionales
+
+- Analista SOC Junior
+- Analista de Seguridad de Aplicaciones
+- Pentester Junior
+- Desarrollador Full Stack
+- Evolución a largo plazo: DevSecOps y Seguridad Cloud
+
+### Competencias técnicas
+
+#### Desarrollo de software
+
+![JavaScript](https://img.shields.io/badge/JavaScript_ES6%2B-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=0B1220)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+
+#### Ciberseguridad — herramientas practicadas
+
+![Nmap](https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logo=nmap&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=zap&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-3E1F47?style=for-the-badge)
+![SQLmap](https://img.shields.io/badge/sqlmap-111827?style=for-the-badge)
+![Nikto](https://img.shields.io/badge/Nikto-374151?style=for-the-badge)
+![THC Hydra](https://img.shields.io/badge/THC_Hydra-111827?style=for-the-badge)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+**Especialidades:** reconocimiento de redes, escaneo, análisis de tráfico, evaluación de seguridad, pruebas de penetración web, pruebas de API, autenticación y autorización, evaluación de vulnerabilidades y pruebas y evaluación de seguridad en aplicaciones móviles.
+
+#### DevSecOps, cloud e infraestructura
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**Actualmente aprendiendo:** fortalecimiento de API REST, implementación de JWT y bcrypt, desarrollo seguro alineado con OWASP, prácticas DevSecOps, seguridad CI/CD y Seguridad Cloud.
+
+#### Bases de datos
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### Experiencia en ciberseguridad
+
+- Reconocimiento de redes y evaluación de vulnerabilidades
+- Pruebas de penetración en aplicaciones web y API REST
+- Evaluación de autenticación y autorización
+- Análisis de tráfico con Wireshark
+- Pruebas dinámicas con OWASP ZAP
+- Pruebas controladas de seguridad de contraseñas con THC Hydra
+- Auditoría de seguridad backend y desarrollo seguro
+- Pruebas y evaluación de seguridad en aplicaciones móviles
+- Laboratorios de seguridad con Docker y hardening de infraestructura
+
+### Proyectos destacados
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3><a href="https://github.com/Robensonl/web_project_api_full">Around The U.S.</a></h3>
+      <p>Aplicación Full Stack para compartir lugares, con React 19, Node.js, Express 5, MongoDB, JWT y bcrypt.</p>
+      <img src="https://raw.githubusercontent.com/Robensonl/web_project_api_full/main/frontend/src/assets/screenshot-home.png" alt="Captura de pantalla de la aplicación Around The U.S." width="100%">
+    </td>
+    <td width="50%">
+      <h3><a href="https://github.com/Robensonl/robengate_sentinel_docs">RobenGate Sentinel</a></h3>
+      <p>Proyecto de portafolio de ciberseguridad y DevSecOps centrado en auditoría de seguridad backend, Docker, desarrollo seguro y evaluación de vulnerabilidades. La documentación pública está disponible; los repositorios de implementación son privados.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>FamilyFinance</h3>
+      <p>Concepto de aplicación MERN para finanzas familiares, con presupuestos, transacciones CAD/USD y visualización financiera. El repositorio y la demo pública aún no están publicados.</p>
+    </td>
+    <td width="50%">
+      <h3><a href="https://educben.com">EducBen</a></h3>
+      <p>Iniciativa educativa en línea centrada en programación y ciberseguridad, con énfasis en la accesibilidad educativa. Actualmente se encuentra en fase de investigación y validación comunitaria.</p>
+    </td>
+  </tr>
+</table>
+
+### Educación
+
+- **Ingeniería Informática — Especialización en Ciberseguridad** · Instituto Profesional Providencia (IPP), Chile · Completada en 2026
+- **Desarrollo Web Full Stack** · TripleTen · Completado en 2026
+
+### Certificaciones
+
+- **CompTIA Security+** · **EN PREPARACIÓN** · No obtenida
+
+### Idiomas
+
+- Inglés · Competencia profesional
+- Francés · Nativo
+- Español · Avanzado
+- Criollo haitiano · Nativo
+
+### Contacto
+
+[![GitHub](https://img.shields.io/badge/GitHub-Robensonl-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Robensonl)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Robenson_Louissaint-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/robenson-louissaint)
+[![EducBen](https://img.shields.io/badge/EducBen-educben.com-1D4ED8?style=flat-square)](https://educben.com)
+
+---
+
+## GitHub activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Robensonl/Robensonl/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Robensonl/Robensonl/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" width="100%">
+</picture>
+
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=Robensonl&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)](https://github.com/Robensonl)
+[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Robensonl&layout=compact&theme=github_dark&hide_border=true)](https://github.com/Robensonl)
+[![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=Robensonl&theme=github-dark-blue&hide_border=true)](https://github.com/Robensonl)
+
+</div>
+
+### Contribution snake setup
+
+The workflow in [`.github/workflows/snake.yml`](./.github/workflows/snake.yml) runs daily at 00:00 UTC and can be started manually from the repository's **Actions** tab.
+
+1. Confirm GitHub Actions is enabled for the repository.
+2. Run **Generate contribution snake** once from **Actions → Generate contribution snake → Run workflow**.
+3. The workflow publishes light and dark SVG files to the `output` branch.
+4. Keep the SVG links in the activity section unchanged; update the action or branch only if the workflow configuration changes.
+
+No third-party account or API key is required for the snake. The typing animation and statistics use public readme services and require no repository secrets.
