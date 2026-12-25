@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner.svg">
-  <img src="./assets/hero-banner.svg" alt="Robenson Louissaint — Building Secure Software. Exploring Cybersecurity. Creating Technology." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/robenson-premium-banner.svg">
+  <img src="./assets/robenson-premium-banner.svg" alt="Robenson Louissaint — Building secure software. Engineering digital solutions. Software development, cybersecurity and DevSecOps. Canada." width="100%">
 </picture>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1400&color=60A5FA&center=true&vCenter=true&width=900&lines=Software+Developer;Cybersecurity+Enthusiast;Ethical+Hacking+Practitioner;Application+Security;DevSecOps+Learner;Technology+Entrepreneur)](https://github.com/Robensonl)

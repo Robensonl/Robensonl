@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="400" viewBox="0 0 1500 400" role="img" aria-labelledby="title description">
+  <title id="title">Robenson Louissaint — Software Development, Cybersecurity and DevSecOps</title>
+  <desc id="description">Building secure software. Engineering digital solutions. Based in Canada.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080F1D"/>
+      <stop offset=".56" stop-color="#0B1730"/>
+      <stop offset="1" stop-color="#102B58"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#60A5FA" stop-opacity=".16"/>
+      <stop offset=".48" stop-color="#1D4ED8" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#93C5FD" stop-opacity=".025"/>
+    </linearGradient>
+    <linearGradient id="shield-stroke" x1=".2" y1="0" x2=".85" y2="1">
+      <stop offset="0" stop-color="#BFDBFE" stop-opacity=".86"/>
+      <stop offset=".5" stop-color="#60A5FA" stop-opacity=".78"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity=".48"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity=".28"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop offset="0" stop-color="#3B82F6" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#93C5FD" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <filter id="soft-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <rect width="1500" height="400" fill="url(#background)"/>
+  <rect width="1500" height="400" fill="url(#grid)"/>
+  <ellipse cx="1230" cy="190" rx="360" ry="300" fill="url(#light)"/>
+  <path d="M0 330 470 0h300L325 400H0Z" fill="#16376B" opacity=".11"/>
+  <path d="M835 400 1240 0h260v166L1060 400Z" fill="#3B82F6" opacity=".035"/>
+  <path d="M0 370H1500" stroke="#93C5FD" stroke-opacity=".12"/>
+
+  <g fill="none" stroke="#60A5FA" stroke-opacity=".22" stroke-width="1.5">
+    <path d="M885 92h116l48 48h76"/>
+    <path d="M930 306h98l50-50h70"/>
+    <path d="M1095 86v34l34 34"/>
+    <path d="M1150 302v-36l27-27"/>
+    <path d="M1390 127h54v-30h36"/>
+    <path d="M1374 276h46l24 24h36"/>
+    <path d="M1450 177h50"/>
+  </g>
+  <g fill="#93C5FD" fill-opacity=".62">
+    <circle cx="1001" cy="92" r="3"/>
+    <circle cx="1125" cy="140" r="3"/>
+    <circle cx="1028" cy="306" r="3"/>
+    <circle cx="1178" cy="240" r="3"/>
+    <circle cx="1444" cy="97" r="3"/>
+    <circle cx="1444" cy="300" r="3"/>
+    <circle cx="1478" cy="177" r="3"/>
+  </g>
+
+  <g transform="translate(1175 76)">
+    <path d="M125 5 230 44v87c0 79-48 132-105 164C68 263 20 210 20 131V44Z"
+      fill="#3B82F6" opacity=".3" filter="url(#soft-glow)"/>
+    <path d="M125 14 219 49v82c0 70-39 119-94 151-55-32-94-81-94-151V49Z"
+      fill="url(#glass)" stroke="url(#shield-stroke)" stroke-width="2"/>
+    <path d="M125 34 200 62v69c0 55-29 95-75 124-46-29-75-69-75-124V62Z"
+      fill="none" stroke="#BFDBFE" stroke-opacity=".18"/>
+    <path d="M125 82v38m0 0-32 28m32-28 32 28m-32 0v40m-32-40v32m64-32v32"
+      fill="none" stroke="#93C5FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".82"/>
+    <g fill="#DCEBFF" stroke="#60A5FA" stroke-width="2">
+      <circle cx="125" cy="76" r="8"/>
+      <circle cx="125" cy="120" r="7"/>
+      <circle cx="93" cy="148" r="7"/>
+      <circle cx="157" cy="148" r="7"/>
+      <circle cx="125" cy="188" r="7"/>
+      <circle cx="93" cy="180" r="5"/>
+      <circle cx="157" cy="180" r="5"/>
+    </g>
+    <path d="M125 199v22m-32-32v13m64-13v13" stroke="#60A5FA" stroke-opacity=".6" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <g transform="translate(112 94)">
+      <rect width="12" height="12" rx="3" fill="#60A5FA"/>
+      <text x="24" y="11" fill="#BFDBFE" font-size="14" font-weight="650" letter-spacing="3.1">SOFTWARE ENGINEERING  /  APPLICATION SECURITY</text>
+    </g>
+    <text x="108" y="198" fill="#FFFFFF" font-size="69" font-weight="760" letter-spacing="3.1">ROBENSON LOUISSAINT</text>
+    <rect x="112" y="225" width="64" height="3" rx="1.5" fill="url(#accent)"/>
+    <text x="112" y="270" fill="#E2E8F0" font-size="24" font-weight="550" letter-spacing=".65">BUILDING SECURE SOFTWARE. ENGINEERING DIGITAL SOLUTIONS.</text>
+    <text x="112" y="321" fill="#93C5FD" font-size="16" font-weight="600" letter-spacing="2.2">SOFTWARE DEVELOPMENT  <tspan fill="#475569">|</tspan>  CYBERSECURITY  <tspan fill="#475569">|</tspan>  DEVSECOPS</text>
+    <g transform="translate(112 349)">
+      <circle cx="5" cy="0" r="4" fill="#60A5FA"/>
+      <text x="19" y="5" fill="#CBD5E1" font-size="14" font-weight="550" letter-spacing="2.4">CANADA</text>
+    </g>
+  </g>
+
+  <path d="M0 1H1500" stroke="#BFDBFE" stroke-opacity=".16"/>
+</svg>
