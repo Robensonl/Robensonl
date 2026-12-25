@@ -10,7 +10,7 @@ Montréal, Québec, Canada
 [English](#english) | [Français](#français)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Robensonl-181717?style=flat-square&logo=github)](https://github.com/Robensonl)
-[![Educational project](https://img.shields.io/badge/Educational_project-educben.com-2563EB?style=flat-square)](https://educben.com)
+
 
 </div>
 
