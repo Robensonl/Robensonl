@@ -13,7 +13,7 @@
 
 **Montréal, Québec, Canada**
 
-EN [English](#english) &nbsp;|&nbsp; 🇫🇷 [Français](#français) &nbsp;|&nbsp; 🇪🇸 [Español](#español)
+EN [English](#english) &nbsp;|&nbsp; FR [Français](#français) &nbsp;|&nbsp; ES [Español](#español)
 
 </div>
 
