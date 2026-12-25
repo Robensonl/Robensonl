@@ -2,26 +2,30 @@
 
 # Robenson Louissaint
 
-**Computer Engineering (Cybersecurity Specialization) & Full Stack Web Developer**  
-*Aspiring SOC Analyst & DevSecOps Engineer*
+**Computer Engineering · Cybersecurity · Full-Stack Development**
+
+*Building practical software with security in mind.*
 
 Montréal, Québec, Canada
 
+[GitHub](https://github.com/Robensonl) · [LinkedIn](https://www.linkedin.com/in/robenson-louissaint/) · [EducBen](https://educben.com)
+
+*Founder and creator of EducBen, an educational project currently in validation.*
+
 [English](#english) | [Français](#français)
 
-[![GitHub](https://img.shields.io/badge/GitHub-Robensonl-181717?style=flat-square&logo=github)](https://github.com/Robensonl)
-[![Educational project](https://img.shields.io/badge/Educational_project-educben.com-2563EB?style=flat-square)](https://educben.com)
-
 </div>
-
----
 
 <a id="english"></a>
 ## English
 
 ### Profile
 
-Computer Engineering student specializing in cybersecurity and Full Stack Web Developer, based in Montréal. Seeking a first role as a **Junior SOC Analyst**, **Application Security Analyst**, or **Full Stack Developer**, with a long-term focus on **DevSecOps and Cloud Security**. Currently preparing for the **CompTIA Security+** certification.
+I’m building my path at the intersection of software development and cybersecurity. With a background in computer engineering (cybersecurity specialization) and full-stack web development, I enjoy turning ideas into useful applications while considering how they’re built, protected, and maintained.
+
+### Career objective
+
+I’m seeking my first professional opportunity in Canada or internationally as a **Junior SOC Analyst**, **Application Security Analyst**, or **Full-Stack Developer**. Over time, I aim to grow toward **DevSecOps and Cloud Security**.
 
 ### What I'm currently focusing on
 
@@ -97,7 +101,11 @@ French (native) · Haitian Creole (native) · Spanish (advanced) · English (pro
 
 ### Profil
 
-Étudiant en ingénierie informatique, spécialisé en cybersécurité, et développeur Web Full Stack à Montréal. Je recherche un premier poste comme **analyste SOC junior**, **analyste en sécurité applicative** ou **développeur Full Stack**, avec une évolution visée vers le **DevSecOps et la sécurité cloud**. Je prépare actuellement la certification **CompTIA Security+**.
+Je construis mon parcours à la croisée du développement logiciel et de la cybersécurité. Formé en ingénierie informatique (spécialisation en cybersécurité) et en développement Web Full Stack, j’aime transformer des idées en applications utiles en réfléchissant à leur conception, leur protection et leur maintenance.
+
+### Objectif professionnel
+
+Je recherche une première expérience professionnelle au Canada ou à l’international comme **analyste SOC junior**, **analyste en sécurité applicative** ou **développeur Full Stack**. À long terme, je souhaite évoluer vers le **DevSecOps et la sécurité infonuagique**.
 
 ### Ce sur quoi je me concentre actuellement
 
